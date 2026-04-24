@@ -10,7 +10,7 @@ export async function runNexusGuard(transactionData: any) {
 
   // Set up Ali's exact model and prompt
   const model = genAI.getGenerativeModel({
-    model: "gemini-1.5-flash",
+    model: "gemini-2.5-flash",
     systemInstruction: `You are Nexus-Guard, an autonomous financial security agent for Malaysian users.
     You will receive a transaction object with: amount, recipient_name, recipient_account, user_note, and recipient_flags.
     

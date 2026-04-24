@@ -47,7 +47,7 @@ export default function Home() {
     }
 
     try {
-      const res = await fetch("/api/scan", {
+      const res = await fetch("/api/guard", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
